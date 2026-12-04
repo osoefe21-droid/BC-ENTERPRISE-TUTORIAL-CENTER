@@ -1,0 +1,6 @@
+{
+  "name": "BC Enterprise Tutorial Center",
+  "description": "Practice Real JAMB. Pass JAMB Once. Full JAMB UTME CBT simulation with 180 questions, 2-hour timer, JAMB /400 scoring, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

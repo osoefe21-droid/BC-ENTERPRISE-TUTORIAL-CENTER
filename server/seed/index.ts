@@ -1,0 +1,43 @@
+import { ENGLISH_QUESTIONS } from './english.ts';
+import { HARD_ENGLISH_QUESTIONS } from './hard_english.ts';
+import {
+  MATHEMATICS_QUESTIONS,
+  PHYSICS_QUESTIONS,
+  CHEMISTRY_QUESTIONS,
+  BIOLOGY_QUESTIONS,
+} from './sciences.ts';
+import { ALL_HARD_STEM_QUESTIONS } from './hard_stem.ts';
+import {
+  ECONOMICS_QUESTIONS,
+  GOVERNMENT_QUESTIONS,
+  LITERATURE_QUESTIONS,
+  CRS_QUESTIONS,
+} from './arts_social.ts';
+import {
+  GEOGRAPHY_QUESTIONS,
+  COMMERCE_QUESTIONS,
+  ACCOUNTING_QUESTIONS,
+} from './commercial_geo.ts';
+import { HISTORY_QUESTIONS } from './history.ts';
+import { ALL_HARD_HUMANITIES_QUESTIONS } from './hard_humanities.ts';
+import type { SeedQuestion } from './types.ts';
+
+export const SEED_QUESTIONS: SeedQuestion[] = [
+  ...ENGLISH_QUESTIONS,
+  ...HARD_ENGLISH_QUESTIONS,
+  ...MATHEMATICS_QUESTIONS,
+  ...PHYSICS_QUESTIONS,
+  ...CHEMISTRY_QUESTIONS,
+  ...BIOLOGY_QUESTIONS,
+  ...ALL_HARD_STEM_QUESTIONS,
+  ...ECONOMICS_QUESTIONS,
+  ...GOVERNMENT_QUESTIONS,
+  ...LITERATURE_QUESTIONS,
+  ...CRS_QUESTIONS,
+  ...HISTORY_QUESTIONS,
+  ...GEOGRAPHY_QUESTIONS,
+  ...COMMERCE_QUESTIONS,
+  ...ACCOUNTING_QUESTIONS,
+  ...ALL_HARD_HUMANITIES_QUESTIONS,
+];
+
